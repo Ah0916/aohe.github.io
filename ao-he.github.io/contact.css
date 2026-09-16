@@ -1,0 +1,31 @@
+.contact-page { min-height: 100svh; display: flex; flex-direction: column; }
+.contact-page .wrap { width: 100%; }
+.contact-main { flex: 1; padding-top: 52px; padding-bottom: 72px; }
+.contact-heading { margin-bottom: 38px; }
+.contact-heading h1 { font: 500 2.25rem/1.25 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing: -.035em; margin: 0 0 12px; }
+.contact-heading > p { color: var(--muted); font-size: 1rem; margin: 0; }
+.contact-panel { display: grid; grid-template-columns: 1.2fr 1fr; gap: 64px; align-items: start; }
+.contact-primary { background: #eaf0f5; padding: 34px; border-radius: 8px; }
+.contact-label, .contact-profiles h2 { font: 500 .875rem/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--muted); margin: 0; letter-spacing: 0; }
+.contact-address { display: flex; align-items: baseline; gap: 22px; width: fit-content; font-size: clamp(1.4rem, 3vw, 1.9rem); letter-spacing: -.035em; margin-top: 14px; color: var(--ink); }
+.contact-address > span { color: var(--blue); font-size: 1.1rem; }
+.contact-affiliation { margin-top: 38px; }
+.contact-affiliation p { margin: 0; font-size: .9375rem; }
+.contact-affiliation p:first-child { font-weight: 500; color: var(--ink); margin-bottom: 6px; }
+.contact-affiliation p:last-child { color: var(--muted); line-height: 1.8; }
+.contact-cv { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid #ccd8e3; padding-top: 21px; margin-top: 32px; font-size: .9375rem; }
+.contact-cv span { font-size: .8125rem; color: var(--muted); }
+.contact-profiles { padding-top: 6px; }
+.contact-profiles > a { display: flex; justify-content: space-between; align-items: center; gap: 20px; border-bottom: 1px solid var(--line); padding: 18px 0; }
+.contact-profiles h3 { margin: 0 0 3px; font-size: 1rem; font-weight: 500; line-height: 1.5; }
+.contact-profiles p { margin: 0; font-size: .875rem; color: var(--muted); }
+.contact-profiles > a > span { color: var(--blue); }
+.contact-profiles > a:hover { text-decoration: none; border-bottom-color: var(--blue); }
+.contact-profiles > a:hover h3 { color: var(--blue); }
+@media (max-width: 720px) {
+  .contact-panel { grid-template-columns: 1fr; gap: 32px; }
+  .contact-main { padding-top: 35px; padding-bottom: 45px; }
+  .contact-primary { padding: 26px; }
+  .contact-heading { margin-bottom: 28px; }
+}
+@media print { .contact-primary { background: transparent; padding: 0; } }

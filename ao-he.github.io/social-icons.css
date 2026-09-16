@@ -1,0 +1,10 @@
+/* Font Awesome icons retained from the original homepage's visual language. */
+.profile-socials { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 20px; }
+.profile-socials .social-button { display: inline-flex; align-items: center; gap: 8px; padding: 8px 11px; border: 1px solid #dce3e9; border-radius: 9px; background: #fff; color: var(--blue); font-size: .875rem; line-height: 1.5; font-weight: 450; transition: border-color .15s ease, background-color .15s ease; }
+.profile-socials .social-button:hover { border-color: #a7bdcf; background: #eef3f7; text-decoration: none; }
+.social-icon { display: inline-block; width: 16px; height: 16px; object-fit: contain; flex-shrink: 0; vertical-align: middle; }
+.contact-profiles h3, .cv-label { display: flex; align-items: center; gap: 10px; }
+.contact-cv .cv-label { font-size: .9375rem; color: var(--blue); }
+.contact-profiles h3 .social-icon { width: 17px; height: 17px; }
+@media (max-width: 560px) { .profile-socials { gap: 8px; } }
+@media (prefers-reduced-motion: reduce) { .profile-socials .social-button { transition: none; } }
