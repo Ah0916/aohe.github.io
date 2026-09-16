@@ -1,0 +1,68 @@
+/* Shared, restrained type scale. Loaded after all page styles. */
+body { font-size: 1rem; line-height: 1.75; }
+h1,
+.page-intro h1,
+.welcome-identity h1,
+.contact-heading h1 {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -.025em;
+  margin-bottom: 14px;
+}
+h2,
+.section-heading h2,
+.portal-card h2,
+.research-note h2 {
+  font-family: inherit;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -.015em;
+}
+h3,
+.featured h3,
+.citation h3,
+.education-list h3 {
+  font-family: inherit;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.55;
+  letter-spacing: 0;
+}
+.project .project-subtitle,
+.intro,
+.bio,
+.page-intro > p:last-child,
+.welcome-introduction > p:first-child,
+.contact-heading > p {
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.75;
+  letter-spacing: 0;
+}
+.contact-address,
+.contact .email { font-family: inherit; font-size: 1.125rem; line-height: 1.65; letter-spacing: 0; }
+.wordmark { font-size: 1.1875rem; letter-spacing: -.025em; }
+.citation .year { font-family: inherit; font-size: .9375rem; }
+.destination-heading h2 { font-size: 1.0625rem; }
+.contact-profiles h2 { font-size: .875rem; }
+.contact-profiles h3 { font-size: 1rem; font-weight: 500; }
+.page-intro { padding: 40px 0 26px; max-width: 760px; }
+.section { padding-block: 32px 40px; }
+.section-heading { margin-bottom: 22px; }
+.featured h3 { margin: 18px 0 8px; }
+.citation { padding-block: 24px; }
+.bio { max-width: 720px; margin-bottom: 32px; }
+.contact-heading { margin-bottom: 28px; }
+@media (max-width: 620px) {
+  h1, .page-intro h1, .welcome-identity h1, .contact-heading h1 { font-size: 1.625rem; }
+  .page-intro { padding-top: 30px; }
+}
+
+/* Navigation without a duplicate name mark. */
+.site-header nav { justify-content: flex-start; }
+.site-header .nav-links { max-width: none; justify-content: flex-start; gap: 14px 28px; }
+@media (max-width: 560px) { .site-header .nav-links { gap: 10px 20px; } }

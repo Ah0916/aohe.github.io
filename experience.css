@@ -1,0 +1,16 @@
+.experience-entry + .experience-entry { border-top: 1px solid var(--line); margin-top: 23px; padding-top: 23px; }
+.experience-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; }
+.experience-heading h3 { margin: 0; max-width: 660px; }
+.experience-date { flex-shrink: 0; font-size: .875rem; color: var(--muted); }
+.experience-entry > p { margin: 12px 0 0; max-width: 740px; color: var(--muted); font-size: 1rem; }
+.experience-institution { margin: 4px 0 0; color: var(--muted); font-size: .9375rem; }
+.skills-list { margin: 0; }
+.skills-list > div { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 28px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.skills-list > div:first-child { padding-top: 0; }
+.skills-list > div:last-child { border: 0; padding-bottom: 0; }
+.skills-list dt { font-weight: 500; font-size: .9375rem; }
+.skills-list dd { margin: 0; font-size: 1rem; color: var(--muted); }
+@media (max-width: 620px) {
+  .experience-heading { flex-direction: column; gap: 5px; }
+  .skills-list > div { grid-template-columns: 1fr; gap: 5px; }
+}

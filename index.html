@@ -1,250 +1,43 @@
 <!doctype html>
-<html lang="zh">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Ao He | Personal Site</title>
-
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-  <style>
-    :root{
-      --bg:#fafafa;
-      --card:#ffffff;
-      --border:#eeeeee;
-      --muted:#666666;
-      --link:#0b57d0;
-      --shadow:0 6px 20px rgba(0,0,0,0.05);
-      --radius:18px;
-    }
-    body{
-      font-family: system-ui,-apple-system,Segoe UI,Roboto,"PingFang SC","Microsoft YaHei",sans-serif;
-      max-width: 920px;
-      margin: 60px auto;
-      padding: 0 20px;
-      line-height: 1.7;
-      background: var(--bg);
-      color:#111;
-    }
-    .card{
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 30px;
-    }
-    h1{ margin:0; font-size: 36px; }
-    .meta{ color: var(--muted); margin-top: 6px; margin-bottom: 18px; }
-    a{ color: var(--link); text-decoration: none; }
-    a:hover{ text-decoration: underline; }
-
-    .links{
-      margin-top: 10px;
-      font-size: 15px;
-      display:flex;
-      flex-wrap:wrap;
-      gap:10px;
-      align-items:center;
-    }
-    .links a{
-      display:inline-flex;
-      align-items:center;
-      gap:8px;
-      padding:6px 10px;
-      border-radius: 12px;
-      border:1px solid #f1f1f1;
-      background:#fff;
-      transition: transform .15s ease, box-shadow .15s ease;
-    }
-    .links a:hover{
-      transform: translateY(-2px);
-      box-shadow: var(--shadow);
-      text-decoration:none;
-    }
-    .section{ margin-top: 34px; }
-    .section h2{ margin: 0 0 12px; }
-
-    .grid{
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-      gap:14px;
-      margin-top: 14px;
-    }
-    .item{
-      border:1px solid #f0f0f0;
-      border-radius:14px;
-      padding:16px;
-      background:#fff;
-      transition: transform .15s ease, box-shadow .15s ease;
-    }
-    .item:hover{
-      transform: translateY(-3px);
-      box-shadow: var(--shadow);
-    }
-    .item p{ margin:8px 0 0; color:#333; }
-    .muted{ color: var(--muted); }
-    .tagline{ margin: 0 0 6px; }
-    ul.clean{
-      margin: 10px 0 0;
-      padding-left: 18px;
-    }
-    ul.clean li{ margin: 6px 0; }
-
-    .pub{
-      border:1px solid #f0f0f0;
-      border-radius:14px;
-      padding:14px 16px;
-      background:#fff;
-      margin:12px 0;
-    }
-    .pub-title{ font-weight: 700; margin:0; }
-    .pub-meta{ margin:6px 0 0; color:#444; }
-    .pub-links{ margin-top:8px; display:flex; gap:12px; flex-wrap:wrap; }
-    .pill{
-      display:inline-flex;
-      gap:8px;
-      align-items:center;
-      padding:6px 10px;
-      border:1px solid #f1f1f1;
-      border-radius:999px;
-      background:#fff;
-      font-size: 14px;
-    }
-
-    footer{
-      color:#777;
-      margin-top: 26px;
-      font-size: 14px;
-    }
-    code{ background:#f6f6f6; padding:2px 6px; border-radius:8px; }
-  </style>
-</head>
-
-<body>
-  <div class="card">
-
-    <h1>Ao He</h1>
-    <div class="meta">PhD Student · Construction / ML / Sensing</div>
-
-    <p class="tagline">
-      I work at the intersection of smart infrastructure, computer vision, and data-driven transportation systems.
-      My current focus is on building interpretable, scene-aware methods to understand cyclist behavior from fixed-camera imagery.
-    </p>
-
-    <div class="links">
-      <a href="mailto:aohe@ufl.edu"><i class="fa-solid fa-envelope"></i> Email</a>
-      <a href="https://scholar.google.com/citations?user=mpcGXTgAAAAJ&hl=en" target="_blank" rel="noreferrer">
-        <i class="fa-solid fa-graduation-cap"></i> Google Scholar
-      </a>
-      <a href="https://www.linkedin.com/in/ao-he" target="_blank" rel="noreferrer">
-        <i class="fa-brands fa-linkedin"></i> LinkedIn
-      </a>
-      <a href="https://github.com/" target="_blank" rel="noreferrer">
-        <i class="fa-brands fa-github"></i> GitHub
-      </a>
-    </div>
-
-    <div class="section" id="education">
-      <h2>Education</h2>
-      <div class="grid">
-        <div class="item">
-          <b>University of Florida</b>
-          <p class="muted">PhD in Construction Management · 2025 – Present</p>
-          <p>Research on smart infrastructure and scene-aware urban mobility analytics.</p>
-     </div>
-          <div class="item">
-          <b>Georgia Institute of Technology</b>
-          <p class="muted">M.S. in Computational Science & Engineering</p>
-          <p>Transportation, AI</p>
-        </div>
-        <div class="item">
-          <b>Georgia Institute of Technology</b>
-          <p class="muted">M.S. in Civil Engineering (2025)</p>
-          <p>Structural analysis / computational methods background.</p>
-        <div class="item">
-          <b>Califronia State University, Northridge</b>
-          <p class="muted">B.S. in Civil Engineering · 2022</p>
-          <p>Structural safety design foundation.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="section" id="research">
-      <h2>Research Interests</h2>
-      <ul class="clean">
-        <li>Scene-aware behavior inference for cyclists and micromobility users</li>
-        <li>Lightweight computer vision pipelines for fixed cameras (detection, tracking, rule-based reasoning)</li>
-        <li>Exposure / safety-relevant behavioral metrics from sparse, time-stamped imagery</li>
-        <li>Smart infrastructure sensing and data-driven decision support</li>
-      </ul>
-    </div>
-
-    <div class="section" id="publications">
-      <h2>Publications</h2>
-
-      <!-- Replace these with your real papers. Keep “in preparation” if needed. -->
-      <div class="pub">
-        <p class="pub-title">CycleSense: Scene-Aware Inference of Urban Cycling Behavior from Fixed Cameras</p>
-        <p class="pub-meta">
-          <span class="muted">Ao He</span> · Vivian Wong · Ricardo Eiris · (others)<br>
-          <span class="muted">Manuscript in preparation / under review</span>
-        </p>
-        <div class="pub-links">
-          <span class="pill"><i class="fa-solid fa-file-lines"></i> Paper (coming soon)</span>
-          <span class="pill"><i class="fa-brands fa-github"></i> Code (coming soon)</span>
-          <span class="pill"><i class="fa-solid fa-chart-line"></i> Dataset notes (coming soon)</span>
-        </div>
-      </div>
-
-      <div class="pub">
-        <p class="pub-title">[Add your next paper title here]</p>
-        <p class="pub-meta">
-          <span class="muted">Authors</span><br>
-          <span class="muted">Venue / Year</span>
-        </p>
-        <div class="pub-links">
-          <a class="pill" href="#" onclick="return false;"><i class="fa-solid fa-link"></i> Link</a>
-        </div>
-      </div>
-
-      <p class="muted" style="margin-top:10px;">
-        Tip: once you have DOI/arXiv links, replace the “coming soon” pills with real <code>&lt;a href="..."&gt;</code> links.
-      </p>
-    </div>
-
-    <div class="section" id="projects">
-      <h2>Projects</h2>
-      <div class="grid">
-        <div class="item">
-          <b>CycleSense</b>
-          <p>
-            A lightweight, interpretable framework for cyclist behavior inference using fixed-camera, time-stamped images.
-            Uses scene ROIs (sidewalk/bikelane/roadway/crosswalk) + rule-based event reasoning to produce behavior metrics.
-          </p>
-        </div>
-        <div class="item">
-          <b>Smart Infrastructure Analytics</b>
-          <p>
-            Methods for turning heterogeneous sensing signals into actionable insights for operations, safety, and maintenance.
-          </p>
-        </div>
-      </div>
-    </div>
-
-    <div class="section" id="cv">
-      <h2>CV</h2>
-      <p>
-        Download my CV:
-        <a href="./cv.pdf"><i class="fa-solid fa-download"></i> cv.pdf</a>
-        <span class="muted">(upload your file to the repo root and name it <code>cv.pdf</code>)</span>
-      </p>
-    </div>
-
-    <footer>© <span id="year"></span> Ao He</footer>
-
-  </div>
-
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear()
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ao He | University of Florida | Computer Vision &amp; Smart Infrastructure</title>
+  <meta name="description" content="Ao He is a Ph.D. student at the University of Florida researching computer vision, transportation, and smart infrastructure.">
+  <link rel="canonical" href="https://ao-he.github.io/">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ao He | University of Florida | Computer Vision &amp; Smart Infrastructure">
+  <meta property="og:description" content="Ao He is a Ph.D. student at the University of Florida researching computer vision, transportation, and smart infrastructure.">
+  <meta property="og:url" content="https://ao-he.github.io/">
+  <meta name="theme-color" content="#f5f7f9">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="welcome.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ProfilePage","url":"https://ao-he.github.io/","mainEntity":{"@type":"Person","@id":"https://ao-he.github.io/#person","name":"Ao He","url":"https://ao-he.github.io/","jobTitle":"Ph.D. Student","affiliation":{"@type":"CollegeOrUniversity","name":"University of Florida"},"email":"mailto:aohe@ufl.edu","sameAs":["https://orcid.org/0009-0005-2107-0088","https://github.com/ao-he","https://www.linkedin.com/in/aohe","https://scholar.google.com/citations?user=mpcGXTgAAAAJ&hl=en"],"knowsAbout":["Computer Vision","Bicyclist Behavior","Smart Infrastructure","Machine Learning","Sensing"]}}
   </script>
-</body>
-</html>
+  <link rel="stylesheet" href="theme.css?v=20260915-academic">
+  <link rel="stylesheet" href="typography.css?v=2">
+  <link rel="stylesheet" href="social-icons.css?v=1">
+</head>
+<body class="welcome-page"><a class="skip" href="#main">Skip to content</a><header class="site-header"><nav class="wrap" aria-label="Main navigation"><div class="nav-links"><a aria-current="page" href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></nav></header><main id="main" class="wrap welcome-main">
+  <section class="welcome-hero" aria-labelledby="welcome-title">
+    <figure class="welcome-portrait"><img src="assets/ao-he-portrait-edited.png" alt="Ao He outdoors, wearing glasses and a blue plaid shirt" width="1224" height="1288" fetchpriority="high"></figure>
+    <div class="welcome-identity">
+      <h1 id="welcome-title">Ao He</h1>
+      <p class="welcome-kicker">Ph.D. Student · University of Florida</p>
+      <p class="welcome-affiliation">M.E. Rinker, Sr. School of Construction Management</p>
+    <div class="welcome-introduction">
+      <p>I use computer vision to study how cyclists move through cities.</p>
+      <p class="welcome-fields">My research focuses on cycling behavior, sensing, and the built environment.</p>
+      <div class="profile-socials"><a class="social-button" href="mailto:aohe@ufl.edu"><img class="social-icon" src="assets/icons/email.svg" width="16" height="16" alt="" aria-hidden="true"><span>Email</span></a><a class="social-button" href="https://scholar.google.com/citations?user=mpcGXTgAAAAJ&amp;hl=en"><img class="social-icon" src="assets/icons/scholar.svg" width="16" height="16" alt="" aria-hidden="true"><span>Google Scholar</span></a><a class="social-button" href="https://www.linkedin.com/in/aohe"><img class="social-icon" src="assets/icons/linkedin.svg" width="16" height="16" alt="" aria-hidden="true"><span>LinkedIn</span></a><a class="social-button" href="https://github.com/ao-he"><img class="social-icon" src="assets/icons/github.svg" width="16" height="16" alt="" aria-hidden="true"><span>GitHub</span></a><a class="social-button" href="cv.pdf"><img class="social-icon" src="assets/icons/cv.svg" width="16" height="16" alt="" aria-hidden="true"><span>CV</span></a></div>
+    </div>
+    </div>
+  </section>
+  <section class="welcome-destinations" aria-label="Explore my work and background">
+    <a class="destination destination-research" href="research.html"><div class="destination-heading"><h2>Research</h2><span aria-hidden="true">↗</span></div><p>Computer vision &amp; urban behavior</p><span class="destination-detail">Explore CycleSense</span></a>
+    <a class="destination" href="publications.html"><div class="destination-heading"><h2>Publications</h2><span aria-hidden="true">↗</span></div><p>Papers &amp; research contributions</p></a>
+    <a class="destination" href="about.html"><div class="destination-heading"><h2>About</h2><span aria-hidden="true">↗</span></div><p>Education &amp; research interests</p></a>
+    <a class="destination" href="contact.html"><div class="destination-heading"><h2>Contact</h2><span aria-hidden="true">↗</span></div><p>Email &amp; academic profiles</p></a>
+  </section>
+</main><footer class="wrap"><span>© <span id="year">2026</span> Ao He</span><span>University of Florida</span><a href="mailto:aohe@ufl.edu">aohe@ufl.edu ↗</a></footer><script src="script.js" defer=""></script></body></html>
