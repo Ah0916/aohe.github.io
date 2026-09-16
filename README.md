@@ -1,102 +1,78 @@
-# Ao He 个人网站
+# Ao He
 
-这是最终维护文件夹。包含五个网页、头像、CV、关键词筛选，以及本地可视化编辑器。后续请修改这一份，不要继续编辑旧的 ah0916 或 ahe619 文件夹。
+This repository contains my personal website: [ao-he.github.io](https://ao-he.github.io/).
 
-正式地址配置为 **https://ao-he.github.io/**，适用于 GitHub 用户名 `ao-he`。目前只是交付文件，并没有自动发布。
+I am a Ph.D. student at the University of Florida. My research focuses on computer vision, cycling behavior, sensing, and the built environment. The site brings together my research, publications, education, teaching experience, and CV.
 
-## 1. 上传 GitHub
+## Site structure
 
-1. 用 `ao-he` 账号打开已有仓库 `ao-he/ao-he.github.io`。无需新建仓库。
-2. 打开仓库，选择 Add file → Upload files。
-3. 把**本文件夹里面的文件和子文件夹**上传到仓库根目录。不要把整个外层文件夹套进去，也不要只上传 ZIP。上传后根目录必须能直接看到 `index.html`。
-4. 同意覆盖旧的 `index.html` 和 `README.md`，同时添加其余新文件，再提交到 `main` 分支。旧仓库只有这两个文件；本版有多个页面，不能只覆盖首页。
-5. Settings → Pages → Build and deployment → Deploy from a branch → `main` + `/(root)` → Save。
-6. 等待 GitHub 部署成功，再打开 https://ao-he.github.io/ 。
+| File | Contents |
+| --- | --- |
+| `index.html` | Introduction and profile links |
+| `research.html` | Research projects and papers organized by topic |
+| `publications.html` | Publication list |
+| `about.html` | Education, teaching experience, skills, and awards |
+| `contact.html` | Contact information and academic profiles |
+| `cv.pdf` | My CV |
+| `assets/` | Portrait and icons |
+| `theme.css` | Colors |
+| `typography.css` | Type sizes and spacing |
+| `styles.css`, `welcome.css`, `contact.css`, `experience.css` | Page layouts |
+| `social-icons.css` | Profile buttons and icons |
+| `research-topics.css`, `research-topics.js` | Research topic filters |
+| `robots.txt`, `sitemap.xml` | Search indexing files |
+| `editor/` | Local content editor |
 
-`.nojekyll` 已包含在包内。它是隐藏文件，Finder 可用 Command+Shift+. 显示；也可以在 GitHub 创建同名空文件。`.gitignore` 不影响网站显示。
+## Local editing
 
-官方说明：https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+The site uses static HTML, CSS, and JavaScript. Files can be edited directly, or through the included local editor. The editor requires Python 3 and has no additional Python dependencies.
 
-GitHub Pages 的个人网址是“用户名.github.io”，不是“用户名.github.com”。仅把仓库起名为 `aohe.github.io` 不会让 ao-he 账号取得这个网址。如以后更换账号或使用自己的域名，需要同时更新所有 HTML 的 canonical/og:url/JSON-LD，以及 robots.txt 和 sitemap.xml。
-
-## 2. 启动本地编辑器
-
-电脑需要 Python 3（制作这份网站的电脑已有）。编辑器不需要安装第三方 Python 包。
-
-### macOS
-
-双击 `editor/Start.command`，保持打开的终端窗口运行。它会自动打开浏览器。
-
-如果双击没有运行，在终端进入网站文件夹，执行：
+From the website directory, run:
 
 ```sh
 python3 editor/server.py
 ```
 
-编辑器地址：http://127.0.0.1:8766/editor/
+On macOS, `editor/Start.command` also launches the editor. On Windows, use `python` if `python3` is unavailable.
 
-如果提示端口占用，可以使用现有编辑器，或运行 `python3 editor/server.py --port 8767`。
+Open [localhost:8766/editor/](http://127.0.0.1:8766/editor/) and leave the terminal running while editing. If the port is in use, choose another one:
 
-### Windows / Linux
+```sh
+python3 editor/server.py --port 8767
+```
 
-在网站文件夹打开终端，运行 `python editor/server.py` 或 `python3 editor/server.py`。关闭服务终端后，本地编辑器停止。
+The editor must run through this server; opening `editor/ui.html` directly will not work.
 
-不要直接双击 `editor/ui.html`；它必须由本地 Python 服务打开。
+### Updating content
 
-## 3. 在 UI 里修改
+- Select a page in the sidebar, then click text or a link to edit it. Double-click paragraphs containing links to preserve their formatting.
+- Select an entry to duplicate, remove, or reorder it. This works for publications, education, teaching experience, and skills.
+- Update research entries with the topic codes `vision`, `ml`, `sensing`, `transport`, `forecasting`, `seismic`, or `sustainability`.
+- Upload a PNG, JPG, or WebP portrait, then save the homepage. The circular crop is retained.
+- Upload a new PDF to replace `cv.pdf`. This change is saved immediately, with a backup of the previous file.
+- Edit page titles and descriptions in the inspector. More detailed metadata, including JSON-LD, can be changed in the HTML.
+- Save each page separately. The editor keeps backups and checks for conflicting file changes before saving.
 
-- **切换页面**：左边选择首页、研究、论文、关于我或联系。
-- **修改文字**：点击预览文字，在右侧改字并点“应用文字”；也可以双击正文或标题，在页面里直接编辑。
-- **含链接的段落**：双击预览直接改，保留其中的链接格式。右侧纯文字输入会禁用，避免误删原链接。
-- **修改链接**：点击页面里的链接，右侧输入新的 URL，点“应用链接”。邮件地址用 `mailto:邮箱`，文件可用 `cv.pdf`。
-- **增删论文、TA、学历、技能**：选中条目中的文字，使用复制、删除、上移或下移。复制后修改标题、日期、链接等内容。
-- **Research 关键词**：选中结果条目，在右侧修改对应的关键词代码。当前支持 vision、ml、sensing、transport、forecasting、seismic、sustainability。
-- **头像**：左侧上传 PNG/JPG/WebP，会切换到首页并更新头像预览；然后保存首页。圆形裁剪样式会保留。
-- **CV**：上传 PDF 后立即覆盖 `cv.pdf`，并备份旧 PDF，无需再点击页面保存。
-- **搜索信息**：右侧修改页面标题和摘要，点应用，再保存。身份标识、网址和 JSON-LD 的详细字段仍需修改源码或请 Codex 调整。
-- **查看不同宽度**：电脑、平板、手机按钮可调整预览宽度；外层窗口太小时预览最大不会超过当前空间。
-- **保存**：点右上“保存此页”。各页单独保存。修改文件与其他程序冲突时会阻止覆盖，避免丢失内容。
-- **恢复**：保存前会自动备份；历史备份可以恢复。备份放在网站文件夹旁边的隐藏文件夹 `.ao-he.github.io-editor-backups`，不在网站内，不要上传它。
+Backups are stored beside the website directory in `.ao-he.github.io-editor-backups`. Keep that folder local.
 
-编辑器预览禁用了网站脚本，保证编辑状态干净。研究关键词筛选等真实交互请点击“打开本地页面”检查。
+The editor disables page scripts in its preview. Open the local page separately to check research filters and other interactions. Publications appearing on both the Research and Publications pages need to be updated in both places. Navigation and footers are also maintained separately on each page. Layout changes are made in CSS.
 
-Research 和 Publications 是两个独立页面，同一篇论文出现在两处，修改时请同步检查两页。导航与页脚也是各页独立的内容。此编辑器主要用于内容维护，不是自由拖拽排版工具；大范围布局调整仍交给 CSS 或 Codex。
+## Publishing updates
 
-## 4. 修改后如何上线
+The repository root should contain `index.html` alongside the other pages, stylesheets, and asset folders. When uploading a downloaded copy, upload the contents of the website folder, not the enclosing folder or ZIP archive.
 
-**本地保存不会自动更新 GitHub。**
+Commit updates to `main`. The GitHub Pages configuration is:
 
-简单方式：在 GitHub 仓库的 Upload files 中上传修改后的文件并提交。改了文字上传对应 HTML；换了头像还要上传新增的 assets 图片；换了简历上传 cv.pdf。也可以使用 GitHub Desktop 管理这个文件夹，提交并 Push。
+- Source: Deploy from a branch
+- Branch: `main`
+- Folder: `/(root)`
 
-编辑器只在本机运行，GitHub Pages 不执行 Python。即使把 editor 文件夹放在仓库里，它也不会变成公开网站上的管理后台，也不会赋予访客写权限。编辑器无 GitHub 密码或 token，不自动推送。
+Keep `.nojekyll` in the repository root. On macOS, Command+Shift+. shows hidden files in Finder.
 
-## 5. 文件对应
+Saving in the local editor does not publish changes. Upload the changed files to GitHub or commit and push them using Git. Include new assets when changing the portrait, and include `cv.pdf` when updating the CV. The editor runs locally and does not provide an online administration page.
 
-| 内容 | 文件 |
-|---|---|
-| 首页、头像与个人简介 | index.html |
-| 项目、关键词与相关论文 | research.html |
-| 完整论文列表 | publications.html |
-| 教育、两段 TA、技能、奖项 | about.html |
-| 联系方式、学术主页链接 | contact.html |
-| 简历 | cv.pdf |
-| 图片 | assets/ |
-| 全站配色 | theme.css |
-| 社交按钮与图标 | social-icons.css、assets/icons/ |
-| 小字号与标题比例 | typography.css |
-| 页面布局 | styles.css、welcome.css、contact.css、experience.css |
-| 关键词筛选逻辑 | research-topics.js |
-| 搜索抓取 | robots.txt、sitemap.xml |
-| 本地编辑器 | editor/ |
+If the site address changes, update the canonical URLs, Open Graph URLs, JSON-LD, `robots.txt`, and `sitemap.xml` together.
 
-## 6. 搜索收录
+## Credits
 
-已配置静态内容、标题、摘要、规范网址、人物结构化数据、robots.txt 和 sitemap.xml。网站公开后，可到 Google Search Console 验证网址所有权并提交 sitemap.xml；然后从 ORCID、Google Scholar、LinkedIn 等个人主页链接到网站。收录与排名由搜索引擎决定，不保证立即出现。
-
-Google 说明：https://developers.google.com/search/docs/fundamentals/seo-starter-guide
-
-## 已检查
-
-网页内部文件链接、五页标题和元数据、编辑器 JS 语法、Python 语法；隔离测试了保存、冲突保护、备份、恢复、上传校验和路径限制；浏览器实测文字选择、修改、撤销、保存。没有对所有布局和上传交互进行穷尽测试。
-
-图标沿用旧版使用的 Font Awesome，以本地 SVG 提供；许可证及署名保存在 assets/icons/LICENSE.txt 和 SVG 文件中。
+Icons are from [Font Awesome](https://fontawesome.com/) and are included as local SVG files. Attribution is retained in the SVGs, with license details in `assets/icons/LICENSE.txt`.
